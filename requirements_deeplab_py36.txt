@@ -1,0 +1,23 @@
+certifi==2021.5.30
+cffi @ file:///tmp/build/80754af9/cffi_1625814693874/work
+colorama @ file:///tmp/build/80754af9/colorama_1607707115595/work
+cycler @ file:///tmp/build/80754af9/cycler_1637851556182/work
+kiwisolver @ file:///tmp/build/80754af9/kiwisolver_1612282412546/work
+matplotlib @ file:///tmp/build/80754af9/matplotlib-base_1603373816490/work
+mkl-fft==1.0.6
+mkl-random==1.0.1
+numpy==1.15.4
+olefile==0.46
+Pillow @ file:///tmp/build/80754af9/pillow_1625649052827/work
+protobuf==3.19.6
+pycparser @ file:///tmp/build/80754af9/pycparser_1636541352034/work
+pyparsing @ file:///tmp/build/80754af9/pyparsing_1635766073266/work
+python-dateutil @ file:///tmp/build/80754af9/python-dateutil_1626374649649/work
+scipy==1.1.0
+six @ file:///tmp/build/80754af9/six_1644875935023/work
+TBB==0.2
+tensorboardX==1.8
+torch==0.4.1
+torchvision==0.2.1
+tornado @ file:///tmp/build/80754af9/tornado_1606942266872/work
+tqdm @ file:///opt/conda/conda-bld/tqdm_1647339053476/work

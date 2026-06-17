@@ -1,0 +1,23 @@
+blessed==1.39.0
+certifi==2021.10.8
+cycler==0.12.1
+ffmpeg==1.4
+fonttools==4.57.0
+kiwisolver==1.4.7
+matplotlib==3.5.3
+numpy==1.22.2
+nvidia-ml-py==13.590.48
+nvitop==1.6.2
+packaging==26.2
+Pillow==9.0.1
+protobuf==3.19.6
+pyparsing==3.1.4
+python-dateutil==2.9.0.post0
+scipy==1.7.3
+six==1.17.0
+tensorboardX==1.8
+torch @ file:///home/server/Downloads/torch-1.9.1%2Bcu111-cp38-cp38-linux_x86_64.whl
+torchvision @ file:///home/server/Downloads/torchvision-0.10.1%2Bcu111-cp38-cp38-linux_x86_64.whl
+tqdm==4.66.5
+typing_extensions==4.1.1
+wcwidth==0.7.0

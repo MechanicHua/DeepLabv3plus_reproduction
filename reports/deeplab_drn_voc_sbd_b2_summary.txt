@@ -1,0 +1,56 @@
+== Parsed Validation Metrics ==
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=0 Acc=0.7792 Acc_class=0.4854 mIoU=0.3105 (31.05%) fwIoU=0.6707
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=1 Acc=0.7966 Acc_class=0.5292 mIoU=0.3480 (34.80%) fwIoU=0.6937
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=2 Acc=0.8019 Acc_class=0.5072 mIoU=0.3499 (34.99%) fwIoU=0.6935
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=3 Acc=0.8109 Acc_class=0.5865 mIoU=0.3934 (39.34%) fwIoU=0.7179
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=4 Acc=0.7960 Acc_class=0.6620 mIoU=0.4126 (41.26%) fwIoU=0.6988
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=5 Acc=0.8352 Acc_class=0.6466 mIoU=0.4565 (45.65%) fwIoU=0.7466
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=6 Acc=0.8329 Acc_class=0.6687 mIoU=0.4667 (46.67%) fwIoU=0.7412
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=7 Acc=0.8254 Acc_class=0.6566 mIoU=0.4529 (45.29%) fwIoU=0.7344
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=8 Acc=0.8393 Acc_class=0.6664 mIoU=0.4841 (48.41%) fwIoU=0.7537
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=9 Acc=0.8232 Acc_class=0.6190 mIoU=0.4449 (44.49%) fwIoU=0.7293
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=10 Acc=0.8324 Acc_class=0.6204 mIoU=0.4466 (44.66%) fwIoU=0.7370
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=11 Acc=0.8243 Acc_class=0.5929 mIoU=0.4330 (43.30%) fwIoU=0.7207
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=12 Acc=0.8229 Acc_class=0.5330 mIoU=0.4017 (40.17%) fwIoU=0.7130
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=13 Acc=0.8302 Acc_class=0.5906 mIoU=0.4242 (42.42%) fwIoU=0.7315
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=14 Acc=0.8402 Acc_class=0.6713 mIoU=0.4895 (48.95%) fwIoU=0.7512
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=15 Acc=0.6992 Acc_class=0.3609 mIoU=0.2383 (23.83%) fwIoU=0.5795
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=16 Acc=0.8287 Acc_class=0.5250 mIoU=0.3967 (39.67%) fwIoU=0.7227
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=17 Acc=0.8442 Acc_class=0.5836 mIoU=0.4554 (45.54%) fwIoU=0.7433
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=18 Acc=0.8589 Acc_class=0.6531 mIoU=0.5009 (50.09%) fwIoU=0.7710
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=19 Acc=0.8586 Acc_class=0.6198 mIoU=0.4891 (48.91%) fwIoU=0.7620
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=20 Acc=0.8461 Acc_class=0.6633 mIoU=0.4841 (48.41%) fwIoU=0.7515
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=21 Acc=0.8445 Acc_class=0.6529 mIoU=0.4823 (48.23%) fwIoU=0.7552
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=22 Acc=0.8615 Acc_class=0.6348 mIoU=0.4986 (49.86%) fwIoU=0.7737
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=23 Acc=0.8498 Acc_class=0.6520 mIoU=0.4872 (48.72%) fwIoU=0.7586
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=24 Acc=0.8507 Acc_class=0.6453 mIoU=0.4943 (49.43%) fwIoU=0.7557
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=25 Acc=0.8703 Acc_class=0.6633 mIoU=0.5271 (52.71%) fwIoU=0.7835
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=26 Acc=0.8722 Acc_class=0.6509 mIoU=0.5320 (53.20%) fwIoU=0.7830
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=27 Acc=0.8642 Acc_class=0.6885 mIoU=0.5249 (52.49%) fwIoU=0.7801
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=28 Acc=0.8863 Acc_class=0.7042 mIoU=0.5657 (56.57%) fwIoU=0.8072
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=29 Acc=0.8961 Acc_class=0.6985 mIoU=0.5899 (58.99%) fwIoU=0.8202
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=30 Acc=0.8776 Acc_class=0.6316 mIoU=0.5311 (53.11%) fwIoU=0.7901
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=31 Acc=0.8903 Acc_class=0.7004 mIoU=0.5828 (58.28%) fwIoU=0.8110
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=32 Acc=0.8848 Acc_class=0.6745 mIoU=0.5609 (56.09%) fwIoU=0.8012
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=33 Acc=0.8795 Acc_class=0.6810 mIoU=0.5586 (55.86%) fwIoU=0.7931
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=34 Acc=0.8747 Acc_class=0.6977 mIoU=0.5569 (55.69%) fwIoU=0.7919
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=35 Acc=0.8840 Acc_class=0.6538 mIoU=0.5504 (55.04%) fwIoU=0.7979
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=36 Acc=0.8945 Acc_class=0.7201 mIoU=0.5979 (59.79%) fwIoU=0.8174
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=37 Acc=0.8744 Acc_class=0.6595 mIoU=0.5385 (53.85%) fwIoU=0.7902
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=38 Acc=0.8897 Acc_class=0.6748 mIoU=0.5776 (57.76%) fwIoU=0.8100
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=39 Acc=0.8952 Acc_class=0.6789 mIoU=0.5862 (58.62%) fwIoU=0.8145
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=40 Acc=0.8839 Acc_class=0.6381 mIoU=0.5507 (55.07%) fwIoU=0.7956
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=41 Acc=0.9026 Acc_class=0.6932 mIoU=0.6094 (60.94%) fwIoU=0.8273
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=42 Acc=0.9002 Acc_class=0.6884 mIoU=0.6068 (60.68%) fwIoU=0.8219
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=43 Acc=0.8906 Acc_class=0.6641 mIoU=0.5828 (58.28%) fwIoU=0.8082
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=44 Acc=0.9001 Acc_class=0.6884 mIoU=0.6066 (60.66%) fwIoU=0.8207
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=45 Acc=0.8844 Acc_class=0.6776 mIoU=0.5828 (58.28%) fwIoU=0.7958
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=46 Acc=0.9003 Acc_class=0.6654 mIoU=0.6031 (60.31%) fwIoU=0.8195
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=47 Acc=0.9024 Acc_class=0.6874 mIoU=0.6128 (61.28%) fwIoU=0.8254
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=48 Acc=0.8885 Acc_class=0.6091 mIoU=0.5564 (55.64%) fwIoU=0.7976
+logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log epoch=49 Acc=0.8966 Acc_class=0.6720 mIoU=0.5973 (59.73%) fwIoU=0.8148
+== Run Directory ==
+run_dir: run/pascal/deeplab-drn-voc-sbd-b2
+model_best: 326329621 bytes
+run/pascal/deeplab-drn-voc-sbd-b2/experiment_0: checkpoint=326329621 bytes, best_pred=0.6128405480150733, parameters=present
+best_mIoU: 0.6128 (61.28%)

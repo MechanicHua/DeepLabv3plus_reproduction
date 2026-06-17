@@ -1,0 +1,43 @@
+name: deeplab_torch19
+channels:
+  - defaults
+dependencies:
+  - _libgcc_mutex=0.1=main
+  - _openmp_mutex=4.5=1_gnu
+  - ca-certificates=2021.10.26=h06a4308_2
+  - certifi=2021.10.8=py38h06a4308_2
+  - ld_impl_linux-64=2.35.1=h7274673_9
+  - libffi=3.3=he6710b0_2
+  - libgcc-ng=9.3.0=h5101ec6_17
+  - libgomp=9.3.0=h5101ec6_17
+  - libstdcxx-ng=9.3.0=hd4cf53a_17
+  - ncurses=6.3=h7f8727e_2
+  - openssl=1.1.1m=h7f8727e_0
+  - pip=21.2.4=py38h06a4308_0
+  - python=3.8.12=h12debd9_0
+  - readline=8.1.2=h7f8727e_1
+  - setuptools=58.0.4=py38h06a4308_0
+  - sqlite=3.37.2=hc218d9a_0
+  - tk=8.6.11=h1ccaba5_0
+  - wheel=0.37.1=pyhd3eb1b0_0
+  - xz=5.2.5=h7b6447c_0
+  - zlib=1.2.11=h7f8727e_4
+  - pip:
+    - cycler==0.12.1
+    - fonttools==4.57.0
+    - kiwisolver==1.4.7
+    - matplotlib==3.5.3
+    - numpy==1.22.2
+    - packaging==26.2
+    - pillow==9.0.1
+    - protobuf==3.19.6
+    - pyparsing==3.1.4
+    - python-dateutil==2.9.0.post0
+    - scipy==1.7.3
+    - six==1.17.0
+    - tensorboardx==1.8
+    - torch==1.9.1+cu111
+    - torchvision==0.10.1+cu111
+    - tqdm==4.66.5
+    - typing-extensions==4.1.1
+prefix: /home/huayu/.conda/envs/deeplab_torch19

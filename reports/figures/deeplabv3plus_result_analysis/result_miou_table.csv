@@ -1,0 +1,8 @@
+key,label,best_miou_percent,summary,log,checkpoint
+resnet_baseline,ResNet VOC+SBD OS16,77.420000,reports/deeplab_resnet_voc_sbd_torch19_1gpu_summary.txt,logs/train/deeplab-resnet-voc-sbd-torch19-1gpu_20260527_130034.log,run/pascal/deeplab-resnet-voc-sbd-torch19-1gpu/model_best.pth.tar
+resnet_batch8,ResNet Batch8 OS16,79.280000,reports/deeplab_resnet_voc_sbd_b8_lr0035_summary.txt,logs/train/deeplab-resnet-voc-sbd-b8-lr0035_20260527_234834.log,run/pascal/deeplab-resnet-voc-sbd-b8-lr0035/model_best.pth.tar
+resnet_voc_only,ResNet VOC only OS16,71.630000,reports/deeplab_resnet_voc_only_b4_lr00175_summary.txt,logs/train/deeplab-resnet-voc-only-b4-lr00175_20260528_181735.log,run/pascal/deeplab-resnet-voc-only-b4-lr00175/model_best.pth.tar
+resnet_os8,ResNet VOC+SBD OS8,72.050000,reports/deeplab_resnet_voc_sbd_os8_b2_summary.txt,logs/train/deeplab-resnet-voc-sbd-os8-b2_20260528_212316.log,run/pascal/deeplab-resnet-voc-sbd-os8-b2/model_best.pth.tar
+resnet_focal,ResNet Focal OS16,72.960000,reports/deeplab_resnet_voc_sbd_focal_b4_summary.txt,logs/train/deeplab-resnet-voc-sbd-focal-b4_20260605_151212.log,run/pascal/deeplab-resnet-voc-sbd-focal-b4/model_best.pth.tar
+mobilenet,MobileNet VOC+SBD OS16,68.440000,reports/deeplab_mobilenet_voc_sbd_b4_summary.txt,logs/train/deeplab-mobilenet-voc-sbd-b4_20260607_003904.log,run/pascal/deeplab-mobilenet-voc-sbd-b4/model_best.pth.tar
+drn,DRN VOC+SBD OS8,61.280000,reports/deeplab_drn_voc_sbd_b2_summary.txt,logs/train/deeplab-drn-voc-sbd-b2_20260607_132030.log,run/pascal/deeplab-drn-voc-sbd-b2/model_best.pth.tar
