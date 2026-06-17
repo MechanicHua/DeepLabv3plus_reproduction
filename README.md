@@ -187,6 +187,7 @@ scripts/generate_deeplab_result_analysis_figures.py \
 - 定量对比、训练曲线、validation mIoU、定性预测和 per-class IoU：[`reports/figures/deeplabv3plus_result_analysis/`](reports/figures/deeplabv3plus_result_analysis/)
 - 结果图说明和数据来源：[`reports/figures/deeplabv3plus_result_analysis/summary.md`](reports/figures/deeplabv3plus_result_analysis/summary.md)
 - 指标表格：`reports/*.txt`、`reports/figures/deeplabv3plus_result_analysis/*.csv`
+- 重要 checkpoint：[`checkpoints/`](checkpoints/)，通过 Git LFS 跟踪。
 
 ## GitHub 推送准备
 
@@ -206,6 +207,18 @@ scripts/git-local.sh log --oneline
 - `env/`
 - `pretrained/torch_home/`
 - `*.pth`、`*.pth.tar`、`*.tar`、`*.tgz`、`*.zip`
+
+例外：`checkpoints/*.pth.tar` 是需要共享的重要模型权重，已通过 Git LFS 跟踪。当前包含：
+
+- `checkpoints/deeplab-resnet-voc-sbd-b8-lr0035_model_best.pth.tar`
+- `checkpoints/deeplab-resnet-voc-sbd-torch19-1gpu_model_best.pth.tar`
+
+首次克隆后下载真实 checkpoint 内容：
+
+```bash
+git lfs install
+git lfs pull
+```
 
 推送到 GitHub 时先在 GitHub 创建空仓库，然后执行：
 

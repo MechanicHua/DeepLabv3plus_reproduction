@@ -17,6 +17,9 @@ wget-log
 *.tar
 *.tgz
 *.zip
+!/checkpoints/
+!/checkpoints/*.pth.tar
+!/checkpoints/*.md
 
 # C extensions
 *.so
