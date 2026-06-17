@@ -1,4 +1,4 @@
-# DeepLabv3+ VOC/SBD 单卡复现实验工作区
+# DeepLabv3+ VOC/SBD 复现实验
 
 本目录是在开源项目 [`jfzhang95/pytorch-deeplab-xception`](https://github.com/jfzhang95/pytorch-deeplab-xception) 基础上建立的 DeepLabv3+ 复现实验工作区。上游项目 HEAD 记录为 `9135e104a7a51ea9effa9c6676a2fcffe6a6a2e6`，原始 README 内容保留在本文后半部分。本项目的重点不是只跑通一次训练命令，而是保留环境、数据、训练、验证、checkpoint、指标表格和可视化结果的完整复现链路。
 
